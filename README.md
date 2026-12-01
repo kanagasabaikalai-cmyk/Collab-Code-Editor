@@ -54,16 +54,10 @@ Open the URL in two browser windows, copy the invite link, and type in both.
 - Cross-origin WebSocket connections are rejected; per-connection flood limit; document size and room/user caps
 - All text from other users is rendered with `textContent`, never `innerHTML`, so shared code or names cannot inject script
 
-## Known limitations (good to mention honestly in interviews)
+##  limitations that i know....
 
 - Edits typed in the instant before a connection drops are lost on reconnect (the editor is locked while offline)
 - The editor is a `<textarea>` with a highlighted overlay, so it suits files of thousands of lines, not hundreds of thousands
 - One server process holds all rooms in memory; scaling out would need sticky sessions or a shared pub/sub (e.g. Redis)
 - Rooms are public to anyone with the link; there are no accounts
 
-## Ideas to extend it
-
-- Undo/redo that only undoes your own edits
-- Multi-file projects and a file tree
-- Run code in a sandbox, show output to everyone
-- Redis pub/sub for horizontal scaling
