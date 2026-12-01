@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CollabCode</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">CollabCode</div>
+  <select id="language" aria-label="Language">
+    <option value="javascript">JavaScript</option>
+    <option value="python">Python</option>
+    <option value="java">Java</option>
+    <option value="c">C</option>
+    <option value="cpp">C++</option>
+    <option value="html">HTML</option>
+    <option value="css">CSS</option>
+    <option value="json">JSON</option>
+    <option value="text">Plain text</option>
+  </select>
+  <input id="name" maxlength="20" aria-label="Your name" placeholder="Your name">
+  <div id="users" class="users" aria-label="People in this room"></div>
+  <span id="status" class="status">Connecting…</span>
+  <button id="copy">Copy invite link</button>
+</header>
+
+<div class="editor" id="editor">
+  <div class="gutter" id="gutter" aria-hidden="true"><div id="gutter-inner"></div></div>
+  <div class="mirror" aria-hidden="true"><pre id="mirror"></pre></div>
+  <textarea id="input" spellcheck="false" autocapitalize="off" autocomplete="off" wrap="off"
+            aria-label="Code editor" disabled></textarea>
+</div>
+
+<script src="/ot.js"></script>
+<script src="/highlight.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
